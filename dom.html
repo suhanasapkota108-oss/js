@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Document Object Model
+    <h2>Demo</h2> <h2>h</h2>
+    <div class="demo">hello</div>
+    <div id="abc">  Hi </div>
+    <script>
+        console.log(document.getElementsByTagName('h2')[0])
+        console.log(document.getElementsByClassName('demo')[0])
+        console.log(document.getElementsById('abc')[0])
+        // OR
+        console.log(document.querySelector('h2'))
+        console.log(document.querySelector('.demo'))
+        console.log(document.querySelector('#abc'))
+        console.log(document.querySelectorAll('h2')[1])
+
+
+    </script>
+    
+</body>
+</html>

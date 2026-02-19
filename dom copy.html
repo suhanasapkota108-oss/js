@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1> Welcome to my Website</h1>
+    <button onclick="document.querySelector('h1').innerText='Hi Suhana'">
+        Click Me</button>
+    <img id="a" src="https://dinoanimals.com/wp-content/uploads/2023/03/Domestic-cat-40.jpg" alt="">
+
+    <button
+        onclick="document.querySelector('#a').src='https://dinoanimals.com/wp-content/uploads/2023/03/Domestic-cat-34.jpg'">
+        NEXT</button>
+
+    <input type="password" name="" id="pass">
+    <button onclick="aa()" id="btn">Show</button>
+    <script>
+        function aa()
+         {
+            if (document.querySelector('#pass').type == 'password')
+        {
+          document.querySelector('#pass').type='text'
+          document.querySelector('#btn').innerText='hide'
+}
+else
+{
+    document.querySelector('#pass').type='password'
+    document.querySelector('#btn').innerText='show'
+}
+}
+    </script>
+
+
+
+
+
+
+
+
+</body>
+
+</html>

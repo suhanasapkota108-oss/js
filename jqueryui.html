@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background: green;
+        }
+    </style>
+      <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+    </head>
+
+<body>
+    <div class="box"></div>
+    <ol>
+        <li>home</li>
+        <li>about</li>
+    </ol>
+    <input id="date">
+
+    <div id="suhana">
+        <h3>Title</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In!</p>
+        <h3>Title</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In!</p>
+        <h3>Title</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In!</p>
+        <h3>Title</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. In!</p>
+    </div>
+<div id="tab">
+    <ul>
+        <li><a href="#tab-1">Home</a></li>
+        
+        <li><a href="#tab-2">About</a></li>
+    </ul>
+    <div id="tab-1">
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Veritatis?
+    </div>
+    <div id="tab-2">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dicta!
+    </div>
+</div>
+
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+    <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+  
+  
+  <script>
+        $("#tab").tabs()
+        $(".box").draggable()
+        $("ol").sortable()
+        $("#date").datepicker()
+        $("#suhana").accordion()
+    </script>
+
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // synchronous => line by line execute
+        console.log("one");
+        console.log("two");
+        console.log("three");
+ // asynchronous => same time multi task
+ // setTimeout
+ setTimeout(()=>{
+    console.log("Hello Nepal")
+ },3000)
+ console.log("hello indoia");
+
+// Callback function
+console.log("buy food")
+function cookfood(callback)
+{
+    console.log("cook food")
+    callback()
+}
+function eat()
+{
+    console.log("eat food")
+}
+setTimeout(cookfood, 4000, eat)
+  
+//Promise
+let meropromise = new Promise ((resolve, reject)=> {
+    if (2==2) {
+        resolve("happy");
+    }
+    else
+    {
+        reject("sad")
+    }
+});
+console.log(meropromise)
+meropromise.then(a=>console.log("sss")).catch(a=>consol.log("failed")).finally(a=>console.log("final res"))
+
+// fetch('https://dummyjson.com/products').then(a=>a.json()).then(b=>console.log(b.products)).catch(()=>console.log("error"))
+   
+//async & await
+async function abcd(){
+    let data = await meropromise;
+    console.log(data);
+}
+abcd();
+
+async function getProduct()
+{
+    let d=await fetch('https://dummyjson.com/products')
+    let r=await d.json()
+    console.log(r.products)
+}
+getProducts()
+// array destructuring
+let fruits=['mango','apple','kiwi']
+console.log(fruits[1])//old process
+let [a,b,c]=fruits
+consol.log(a); console.log(b)
+
+// object destructuring
+let person={name:'suhana', roll:22, edu:'master'}
+console.log(person.name)
+let {name, roll, edu}=person
+console.log(name)  
+   
+   
+   
+   </script>
+
+
+</body>
+
+</html>
